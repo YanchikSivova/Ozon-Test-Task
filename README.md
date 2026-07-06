@@ -105,5 +105,5 @@ Response
 ## Запуск тестов
 
 ```cmd
-go test ./..
+go test ./...
 ```
